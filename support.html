@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サポート | BLE Finder</title>
+<meta name="description" content="BLE Finderのサポートページ。使い方、よくある質問、お問い合わせ先。">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img class="icon" src="icon.png" alt="BLE Finder アイコン">
+  <h1>サポート</h1>
+  <p class="tagline">BLE Finder — Support</p>
+  <nav>
+    <a href="index.html">ホーム</a>
+    <a href="support.html" class="active">サポート</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </nav>
+</header>
+
+<main>
+  <div class="card">
+    <h2>使い方</h2>
+    <ul>
+      <li><strong>1. スキャン</strong> — アプリを起動すると自動的に周辺のBLE機器のスキャンが始まります。</li>
+      <li><strong>2. 絞り込み</strong> — 検索欄に機器名の一部（例: "Even"）を入力すると一覧を絞り込めます。右上のボタンで全機器表示に切り替えられます。</li>
+      <li><strong>3. 追跡</strong> — 一覧から機器をタップすると追跡画面が開きます。電波強度（RSSI）が大きいほど機器が近くにあります。近づくほど振動が強くなります。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>よくある質問</h2>
+
+    <h3>Q. 機器が一覧に表示されません</h3>
+    <ul>
+      <li>iOSの設定でBluetoothがオンになっているか確認してください。</li>
+      <li>「設定 &gt; アプリ &gt; BLE Finder」でBluetoothの使用が許可されているか確認してください。</li>
+      <li>探したい機器が省電力モードや電源オフになっていると検出できません。</li>
+      <li>フィルタが有効になっている場合は、右上のボタンで全機器表示に切り替えてみてください。</li>
+    </ul>
+
+    <h3>Q. 距離の表示はどのくらい正確ですか？</h3>
+    <p>電波強度（RSSI）に基づく<strong>目安</strong>です。障害物や電波環境により大きく変動するため、正確な距離測定ではありません。「近づくと値が大きくなる」ことを手がかりに探してください。</p>
+
+    <h3>Q. 機器名が「Unknown」と表示されます</h3>
+    <p>名前を発信していないBLE機器は「Unknown」と表示されます。これはアプリの不具合ではありません。</p>
+
+    <h3>Q. インターネット接続は必要ですか？</h3>
+    <p>不要です。本アプリは完全にオフラインで動作し、外部との通信は一切行いません。</p>
+  </div>
+
+  <div class="card">
+    <h2>お問い合わせ</h2>
+    <p>不具合のご報告・ご要望は、下記メールアドレスまでお気軽にご連絡ください。</p>
+    <p><a href="mailto:dm@necobit.com">dm@necobit.com</a></p>
+    <p class="muted">通常、数日以内に返信いたします。</p>
+  </div>
+
+  <div class="card">
+    <h2>English</h2>
+    <p><strong>How to use:</strong> Launch the app to start scanning automatically. Filter devices by name with the search bar, and tap a device to open the tracker view — the higher the RSSI, the closer the device. Haptic feedback gets stronger as you approach.</p>
+    <p><strong>Troubleshooting:</strong> Make sure Bluetooth is turned on and the app has Bluetooth permission (Settings &gt; Apps &gt; BLE Finder). Distance shown is an estimate based on signal strength, not a precise measurement. No internet connection is required.</p>
+    <p><strong>Contact:</strong> <a href="mailto:dm@necobit.com">dm@necobit.com</a></p>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 necobit — <a href="mailto:dm@necobit.com">dm@necobit.com</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+:root {
+  --blue: #1d8ef7;
+  --navy: #081f3e;
+  --bg: #f5f8fc;
+  --text: #1c2733;
+  --muted: #5b6b7c;
+  --card: #ffffff;
+  --border: #e3eaf2;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.8;
+}
+
+header {
+  background: linear-gradient(160deg, #1d8ef7 0%, #081f3e 100%);
+  color: #fff;
+  text-align: center;
+  padding: 56px 24px 48px;
+}
+
+header img.icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  margin-bottom: 16px;
+}
+
+header h1 { font-size: 1.9rem; font-weight: 700; }
+header p.tagline { opacity: 0.85; margin-top: 6px; font-size: 0.95rem; }
+
+nav {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+
+nav a:hover, nav a.active { background: rgba(255, 255, 255, 0.15); }
+
+main {
+  max-width: 760px;
+  margin: -24px auto 48px;
+  padding: 0 20px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px 36px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 12px rgba(8, 31, 62, 0.06);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: var(--navy);
+  border-left: 4px solid var(--blue);
+  padding-left: 12px;
+}
+
+.card h3 { font-size: 1.05rem; margin: 20px 0 8px; color: var(--navy); }
+.card p, .card li { color: var(--text); font-size: 0.95rem; }
+.card ul { padding-left: 1.4em; margin: 8px 0; }
+.card .muted { color: var(--muted); font-size: 0.85rem; }
+
+.card a { color: var(--blue); }
+
+.badge {
+  display: inline-block;
+  background: #e8f3ff;
+  color: #0b62b8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin: 2px 4px 2px 0;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding: 24px;
+}
+
+footer a { color: var(--muted); }
+
+hr.sep { border: none; border-top: 1px solid var(--border); margin: 28px 0; }
+
+.lang-divider {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  margin: 8px 0 24px;
+}
